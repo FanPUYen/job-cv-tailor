@@ -1,0 +1,4 @@
+interface:
+  display_name: "Job CV Tailor"
+  short_description: "Find jobs and tailor CVs to each role"
+  default_prompt: "Use $job-cv-tailor to search suitable jobs from my CV and create targeted CV versions."
